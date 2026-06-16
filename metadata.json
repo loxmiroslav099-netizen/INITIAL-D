@@ -1,0 +1,6 @@
+{
+  "name": "Initial D Wiki",
+  "description": "Інтерактивна українська енциклопедія про легендарне аніме Initial D з картами трас та інформацією про машини.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
